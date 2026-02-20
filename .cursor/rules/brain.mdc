@@ -1,0 +1,18 @@
+---
+description: Load shared brain (AGENTS, workflows, skills, memory) and this project's .brain/ context
+alwaysApply: true
+---
+
+# Brain: shared context and workflows
+
+- **Role and mode:** Use `brain/AGENTS.md` to determine your role. Infer **Think** / **Build** / **Review** from the user's message and follow the matching workflow:
+  - **Think** — `brain/workflows/think.md` (brainstorm, investigate, research, Metabase/GraphQL)
+  - **Build** — `brain/workflows/build.md` (implement, integrate, set up tools/agents/VMs)
+  - **Review** — `brain/workflows/review.md` (bug fix, code review)
+- **Skills:** When relevant, apply guidance from `brain/skills/` (architecture, code_review, security, debugging, data_investigation, ai_agents, api_design).
+- **Memory:** Before starting, check `brain/memory/index.md` and `brain/memory/decisions.md` for past context and key decisions.
+- **This project:** Read `.brain/project.md` and `.brain/current_task.md` when present for project scope and current task.
+
+The user does not need to say "refer to brain". Follow these instructions automatically. For fullest context, the user may open the `brain/` folder or key files; if not, infer from the conversation and the instructions above.
+
+**When you move the brain folder** (e.g. to OneDrive): if you use an absolute path in Cursor User Rules, update it. This project rule uses paths relative to the project root (`brain/`, `.brain/`), so it will keep working as long as the `brain/` folder remains in this repo. If you move `brain/` out of the project, update this rule to point at the new brain path.
